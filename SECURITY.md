@@ -9,6 +9,8 @@ subject - or use **"Report a vulnerability"** on this repository's Security tab.
 - A serious problem is fixed as quickly as it safely can be, and everyone using AbleScribe is told by a safety notice when they
   next open it.
 - You'll be told when the fix is out, and thanked by name if you'd like.
+- If the problem is in a part AbleScribe uses from another project (such as pdf.js or Electron), it's passed on to that
+  project privately too, and AbleScribe is updated as soon as their fix is out.
 
 ## Updates
 - AbleScribe updates itself: a new version downloads quietly and goes in the next time AbleScribe is closed.
